@@ -7293,18 +7293,6 @@
 		(uuid "fff1662e-6276-4142-af87-4733740dc2d3")
 	)
 	(no_connect
-		(at 415.29 63.5)
-		(uuid "019c6f11-ed0f-4ad7-8095-01dcce6a161a")
-	)
-	(no_connect
-		(at 445.77 63.5)
-		(uuid "1065e5ab-4828-49f8-b1da-3c4c5fbcd67a")
-	)
-	(no_connect
-		(at 251.46 38.1)
-		(uuid "16682cb1-5c95-48b1-bcc2-ef0277d81c35")
-	)
-	(no_connect
 		(at 458.47 43.18)
 		(uuid "16bd2f42-5a98-4c03-8437-341986ab2191")
 	)
@@ -7357,10 +7345,6 @@
 		(uuid "5dbba391-fd46-4901-8f3a-cc86a14ca64f")
 	)
 	(no_connect
-		(at 445.77 27.94)
-		(uuid "5e72b222-9a5d-4b8c-a70e-c1f2cb319ef4")
-	)
-	(no_connect
 		(at 445.77 78.74)
 		(uuid "662579c2-c339-41dc-808a-c64c14699cb7")
 	)
@@ -7371,10 +7355,6 @@
 	(no_connect
 		(at 488.95 114.3)
 		(uuid "7472779b-0482-4033-bcab-44adb2545053")
-	)
-	(no_connect
-		(at 415.29 135.89)
-		(uuid "7821131d-6a52-4af1-be6b-6a3c15a7af59")
 	)
 	(no_connect
 		(at 109.22 31.75)
@@ -7391,10 +7371,6 @@
 	(no_connect
 		(at 415.29 151.13)
 		(uuid "899a27c2-38e4-414b-b1b6-fb9fb2e7c300")
-	)
-	(no_connect
-		(at 445.77 135.89)
-		(uuid "901ca613-5ec9-42a3-84c6-42b0a224e59f")
 	)
 	(no_connect
 		(at 139.7 31.75)
@@ -7429,20 +7405,12 @@
 		(uuid "a53741f9-195c-479c-86c8-f3e0af86948c")
 	)
 	(no_connect
-		(at 220.98 38.1)
-		(uuid "a6078a41-e5ca-4c12-817f-5f26fb035173")
-	)
-	(no_connect
 		(at 90.17 146.05)
 		(uuid "a62157e6-9d2d-4aa3-bf58-06f8b0858047")
 	)
 	(no_connect
 		(at 488.95 63.5)
 		(uuid "a94a00d8-eca6-493c-871e-3de00b1d8c45")
-	)
-	(no_connect
-		(at 445.77 99.06)
-		(uuid "ab1bd672-1517-4bea-9e1b-88edc18c6601")
 	)
 	(no_connect
 		(at 59.69 176.53)
@@ -7493,20 +7461,12 @@
 		(uuid "cc3a19ef-b432-4bc4-8d17-df8b45cc3c9b")
 	)
 	(no_connect
-		(at 415.29 99.06)
-		(uuid "d79fe50a-cb6b-4e2f-9de8-f5fcf47c15d6")
-	)
-	(no_connect
 		(at 90.17 138.43)
 		(uuid "d7d1e827-81e4-4eae-afa1-0dd3ec09ca3a")
 	)
 	(no_connect
 		(at 46.99 138.43)
 		(uuid "e8480086-0d6d-4459-96d7-68d0fccddaa6")
-	)
-	(no_connect
-		(at 415.29 27.94)
-		(uuid "eda87c1d-3026-4d88-b998-ff1bd2d4ee60")
 	)
 	(no_connect
 		(at 445.77 43.18)
@@ -9924,7 +9884,7 @@
 		)
 		(uuid "1458a8a1-60c9-47e3-b704-295799af8d5c")
 	)
-	(label "RS485A"
+	(label "RS485+"
 		(at 139.7 41.91 0)
 		(effects
 			(font
@@ -10074,7 +10034,7 @@
 		)
 		(uuid "2b5f7e44-526f-4856-905d-380d40d2bce8")
 	)
-	(label "RS485B"
+	(label "RS485-"
 		(at 80.01 39.37 0)
 		(effects
 			(font
@@ -10173,16 +10133,6 @@
 			(justify right bottom)
 		)
 		(uuid "36ce9e01-ba80-4668-95ed-2ae9cd399cf1")
-	)
-	(label "6_Hi"
-		(at 316.23 153.67 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "389870fc-0aea-4322-a0a8-2302c50643f4")
 	)
 	(label "UART_RX"
 		(at 34.29 35.56 180)
@@ -10404,7 +10354,7 @@
 		)
 		(uuid "518b976b-a712-4c2d-9aec-8a0e238bc8e9")
 	)
-	(label "RS485B"
+	(label "RS485-"
 		(at 29.21 63.5 180)
 		(effects
 			(font
@@ -10454,7 +10404,7 @@
 		)
 		(uuid "56a9cdfe-ed4a-453d-bc6e-bc3026252b9a")
 	)
-	(label "RS485A"
+	(label "RS485+"
 		(at 80.01 46.99 0)
 		(effects
 			(font
@@ -10474,15 +10424,15 @@
 		)
 		(uuid "587294ab-398e-4ef2-9025-ec69f335e4ba")
 	)
-	(label "GND"
-		(at 316.23 156.21 180)
+	(label "E3+"
+		(at 415.29 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "599718d5-dab7-4415-8151-084cfc34f51b")
+		(uuid "591351d5-462f-479f-bf03-131921910105")
 	)
 	(label "UART_RX"
 		(at 90.17 158.75 0)
@@ -10503,6 +10453,16 @@
 			(justify right bottom)
 		)
 		(uuid "5e7e4cbd-f1e3-41e3-827b-372e3e0ab495")
+	)
+	(label "E2+"
+		(at 415.29 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5ee9763c-20e5-4ea1-a0d1-67977eb6236b")
 	)
 	(label "6_Hi"
 		(at 311.15 161.29 180)
@@ -10543,6 +10503,16 @@
 			(justify left bottom)
 		)
 		(uuid "631bcba2-8482-40af-8091-bcb06d5396e3")
+	)
+	(label "6_Hi"
+		(at 316.23 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "654a39cd-3f2d-4d66-b009-d9c23263dce4")
 	)
 	(label "REFN0_2"
 		(at 257.81 245.11 180)
@@ -10594,6 +10564,16 @@
 		)
 		(uuid "6eba9ce8-ff3a-45b6-94be-19a80fb6f13d")
 	)
+	(label "E2+"
+		(at 445.77 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f884003-2f2b-4f52-9359-90de5f273bcb")
+	)
 	(label "NRST"
 		(at 46.99 146.05 180)
 		(effects
@@ -10613,6 +10593,16 @@
 			(justify right bottom)
 		)
 		(uuid "748a4c38-9554-4916-9edc-a0db47a9f4aa")
+	)
+	(label "E3+"
+		(at 445.77 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78717abf-f666-4b7d-a97a-ccb48958f298")
 	)
 	(label "VSS_1"
 		(at 80.01 176.53 270)
@@ -10664,7 +10654,7 @@
 		)
 		(uuid "7fa91cdc-a430-42c8-8310-aaa781c0d262")
 	)
-	(label "RS485B"
+	(label "RS485-"
 		(at 139.7 36.83 0)
 		(effects
 			(font
@@ -10744,6 +10734,16 @@
 		)
 		(uuid "8573e056-4386-440c-9086-cc6e3293ebba")
 	)
+	(label "E4+"
+		(at 445.77 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8815f8ae-3b5a-4f0c-b567-7ab6c7ad06f8")
+	)
 	(label "SYS_SWDIO"
 		(at 220.98 33.02 180)
 		(effects
@@ -10784,7 +10784,7 @@
 		)
 		(uuid "8ae3ceff-f106-41e6-a383-8a743ef4495e")
 	)
-	(label "RS485A"
+	(label "RS485+"
 		(at 29.21 66.04 180)
 		(effects
 			(font
@@ -10864,7 +10864,17 @@
 		)
 		(uuid "8f9d12c9-c2ef-416f-af51-cc626f022a0f")
 	)
-	(label "RS485B"
+	(label "E4+"
+		(at 415.29 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "91cef082-1191-4687-b185-b19d791ddb32")
+	)
+	(label "RS485-"
 		(at 109.22 36.83 180)
 		(effects
 			(font
@@ -10913,6 +10923,16 @@
 			(justify left bottom)
 		)
 		(uuid "968d522a-4b4b-450b-9703-22b79708155e")
+	)
+	(label "3V3"
+		(at 220.98 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "97fff07d-231a-4485-898b-8e477ae56e0a")
 	)
 	(label "AIN3_4"
 		(at 229.87 208.28 180)
@@ -11174,6 +11194,16 @@
 		)
 		(uuid "b74b88f0-6b21-403d-a942-aabdcdf65e43")
 	)
+	(label "E1+"
+		(at 415.29 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b7bdccf2-22f5-496a-a7fe-fbe68c169577")
+	)
 	(label "3V3"
 		(at 127 111.76 0)
 		(effects
@@ -11214,6 +11244,16 @@
 		)
 		(uuid "c04aa15c-79b3-495d-bbf6-46fc8d9cc3ea")
 	)
+	(label "E1+"
+		(at 445.77 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c19591d2-44eb-4968-8653-9fde5a0d85bc")
+	)
 	(label "E3-"
 		(at 445.77 109.22 0)
 		(effects
@@ -11233,6 +11273,26 @@
 			(justify left bottom)
 		)
 		(uuid "c6f0d429-92b4-4be4-916f-e27b8c340e8d")
+	)
+	(label "3V3"
+		(at 251.46 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c913ad1b-7415-4a63-a607-e52bcf1caab3")
+	)
+	(label "GND"
+		(at 316.23 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "caa56f21-e30e-42ae-92eb-2edbaf30e491")
 	)
 	(label "5V"
 		(at 92.71 35.56 0)
@@ -11384,7 +11444,7 @@
 		)
 		(uuid "d63985e7-17d1-4576-a983-9f3c530c3fe7")
 	)
-	(label "RS485A"
+	(label "RS485+"
 		(at 109.22 41.91 180)
 		(effects
 			(font
